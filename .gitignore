@@ -4,3 +4,10 @@ counts.json
 POSTS.json
 .env
 .gitignore
+kit/
+transcripts.tar.gz
+keypair.json
+.main.ts.baseline
+!.makefun/
+!.makefun/owner.json
+!.makefun/freshness.json
