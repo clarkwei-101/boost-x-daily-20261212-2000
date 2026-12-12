@@ -1,0 +1,6 @@
+node_modules/
+.output/
+counts.json
+POSTS.json
+.env
+.gitignore

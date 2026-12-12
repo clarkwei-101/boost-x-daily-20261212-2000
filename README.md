@@ -1,0 +1,1 @@
+node main.ts — read the rules file in the repository and write one entry text to MAKEFUN_OUTPUT_DIR/entry.txt. The entry is a brief of the task and policy, in words of its own carrying make.fun and/or @makefunai and a make.fun play code. No input is read, no network is used, and the entry is written even when no case is mounted.
